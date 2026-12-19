@@ -1,4 +1,4 @@
-# Jakub Kiełbasiewicz
+# Jakkie
 
 PhD candidate working on cooperative localization, building [aviato.space](https://aviato.space) from Wrocław, Poland.
 
