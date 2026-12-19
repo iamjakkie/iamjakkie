@@ -1,18 +1,17 @@
-# jakkie
+# Jakub Kiełbasiewicz
 
-You found my GitHub. Congrats, or condolences.
+PhD candidate working on cooperative localization, building [aviato.space](https://aviato.space) from Wrocław, Poland.
 
-I work on navigation, at every level. From the signal up: raw GNSS samples turned into a position by a receiver I'm writing myself. Then inertial navigation and sensor fusion for when that position goes away. Then drones and swarms that keep working without it. Next stop is space, to see what an INS can do in orbit, where the accelerometer reads zero and "down" is a matter of opinion. I'm also doing a PhD on cooperative navigation, which is the same problem with more paperwork.
+My background is large-scale data engineering (Databricks, lakehouse architectures). Most of my current work sits at the intersection of **navigation, state estimation, and geospatial intelligence**, written primarily in **Rust**.
 
-Mostly Rust, because I like my bugs caught at compile time and my segfaults theoretical. I write the maths by hand until it stops lying to me. In a past life I did data infrastructure, so I still think every problem is a time series. I'm usually right.
+### Focus areas
+- **Navigation & estimation** — GNSS, inertial navigation, Kalman filtering, and cooperative localization for GNSS-denied UAVs and swarms.
+- **Geospatial & GEOINT systems** — open-source spatial lakehouses (GeoParquet, H3, Arrow, DuckDB, DataFusion, Databricks) for ADS-B GNSS interference mapping, SAR imagery, and AIS tracking.
+- **Numerical & systems Rust** — writing core math and data tooling from first principles rather than treating them as black boxes.
 
-    position ........ known, roughly
-    uncertainty ..... growing
-    calibration ..... pending since August
-    orbit ........... not yet
-    coffee .......... nominal
-    sleep ........... scheduled for after the PhD
+### Public repos
+- [`numb.rs`](https://github.com/iamjakkie/numb.rs) — numerical linear algebra in Rust
+- [`qbit.rs`](https://github.com/iamjakkie/qbit.rs) — Rust systems/quantum experiments
+- [`Proficere`](https://github.com/iamjakkie/Proficere) — local learning companion for books, courses, and spaced recall
 
-Stuff goes public when it works, which keeps this page tidy.
-
-Still reading? You've got more free time than I do → [iamjakkie.github.io](https://iamjakkie.github.io)
+[iamjakkie.github.io](https://iamjakkie.github.io) · [aviato.space](https://aviato.space) · [@iamjakkie](https://x.com/iamjakkie)
